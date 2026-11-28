@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Android Bridge X</string>
+    <string name="tagline">Your Android. Your Control. Your Bridge.</string>
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_usb">USB &amp; Cibles</string>
+    <string name="nav_wireless">Sans fil</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_engines">Moteurs</string>
+    <string name="abx_foreground_channel_name">Sessions ABX actives</string>
+    <string name="abx_foreground_channel_desc">Maintient la connexion USB Host ADB et le streaming Logcat sous MIUI/HyperOS.</string>
+</resources>

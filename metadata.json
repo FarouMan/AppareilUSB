@@ -1,0 +1,6 @@
+{
+  "name": "Android Bridge X",
+  "description": "Station d'administration Android native : USB Host ADB (OTG), Wireless Debugging TLS/SPAKE2+, moteur Binder alternatif à Shizuku et Root Manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
